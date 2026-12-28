@@ -1,0 +1,21 @@
+/* Alternative ohne Bildrahmen. Die Stadt bleibt am unteren Fensterrand.
+   Die Bewegungen der Figuren sind weiter an 800:334 gebunden. */
+@media(min-width:956px){
+ .user-page-unscoped>.header-wrap>.banner{
+   isolation:auto;aspect-ratio:auto!important;height:0!important;
+   margin-top:clamp(72px,17vh,200px)!important;overflow:visible!important;
+   border-radius:14px!important;background:none!important;
+ }
+ .user-page-unscoped .header-wrap>.banner>.container{border-radius:14px}
+ .user-page-unscoped .header-wrap>.banner::before,.user-page-unscoped .header-wrap>.banner::after{
+   position:fixed;top:calc(100vh - 41.75vw);top:calc(100dvh - 41.75vw);z-index:-1
+ }
+ .user-page-unscoped .header-wrap>.banner::before{width:100vw;mask:linear-gradient(transparent,#000 15%)}
+ .user-page-unscoped>.header-wrap,.user-page-unscoped>.content.container{width:clamp(810px,58vw,var(--e10-width))!important}
+ .user-page-unscoped .header-wrap>.nav-wrap{left:184px;right:134px}
+ .user-page-unscoped .header-wrap .nav-wrap>.nav.container{gap:15px}
+ .user-page-unscoped .nav-wrap .nav .link::before{display:none}
+ .user-page-unscoped .nav-wrap .nav .link{font-size:12.5px!important}
+ .user-page-unscoped .activity-feed-wrap>.section-header{background:var(--e10-ink);padding:7px 12px;border-radius:10px}
+ .user-page-unscoped>.content>.overview{gap:16px!important}
+}
